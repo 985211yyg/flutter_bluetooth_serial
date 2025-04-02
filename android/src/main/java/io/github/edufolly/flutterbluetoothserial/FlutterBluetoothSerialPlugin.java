@@ -413,7 +413,7 @@ public class FlutterBluetoothSerialPlugin implements FlutterPlugin, ActivityAwar
                             if (grantResults.length > 0 && grantResults[0] == PackageManager.PERMISSION_GRANTED) {
                                 pendingPermissionsEnsureCallbacks.onResult(true);
                             } else {
-                                pendingPermissionsEnsureCallbacks.onResult(true);
+                                pendingPermissionsEnsureCallbacks.onResult(false);
                             }
                             pendingPermissionsEnsureCallbacks = null;
                             return true;

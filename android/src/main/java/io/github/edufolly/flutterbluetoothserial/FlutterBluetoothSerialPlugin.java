@@ -410,7 +410,11 @@ public class FlutterBluetoothSerialPlugin implements FlutterPlugin, ActivityAwar
                 (requestCode, permissions, grantResults) -> {
                     switch (requestCode) {
                         case REQUEST_COARSE_LOCATION_PERMISSIONS:
-                            pendingPermissionsEnsureCallbacks.onResult(grantResults[0] == PackageManager.PERMISSION_GRANTED);
+                            if (grantResults.length > 0 && grantResults[0] == PackageManager.PERMISSION_GRANTED) {
+                                pendingPermissionsEnsureCallbacks.onResult(true);
+                            } else {
+                                pendingPermissionsEnsureCallbacks.onResult(false);
+                            }
                             pendingPermissionsEnsureCallbacks = null;
                             return true;
                     }

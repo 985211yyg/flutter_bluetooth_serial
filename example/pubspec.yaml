@@ -20,7 +20,7 @@ dev_dependencies:
   flutter_test:
     sdk: flutter
 
-  flutter_bluetooth_serial_ble:
+  bluetooth_serial_ble:
     path: ../
   integration_test:
     sdk: flutter

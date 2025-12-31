@@ -1,7 +1,7 @@
 import 'dart:async';
 
 import 'package:flutter/material.dart';
-import 'package:flutter_bluetooth_serial_ble/flutter_bluetooth_serial_ble.dart';
+import 'package:bluetooth_serial_ble/flutter_bluetooth_serial_ble.dart';
 
 import './BluetoothDeviceListEntry.dart';
 
